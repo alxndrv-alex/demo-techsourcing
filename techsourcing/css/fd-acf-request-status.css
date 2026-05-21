@@ -1,0 +1,14 @@
+.fd_field_request_status_wrapper {
+	margin-top: 20px;
+	display: flex;
+	flex-direction: row;
+	gap: 50px;
+	justify-content: center;
+}
+.fd_field_request_status_wrapper span {
+	line-height: 30px;
+}
+.fd_field_request_status_wrapper select {
+	width: 200px;
+	margin-left: 10px;
+}
